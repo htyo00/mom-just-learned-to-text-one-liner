@@ -1,8 +1,8 @@
 # Mom Just Learned to Text: The One-Liner
 
-![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
-![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)
-![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-orange.svg)
+[![make.fun](https://make.fun/badge/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8.svg)](https://make.fun/bounty/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8)
+[![rank](https://make.fun/badge/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8/htyo00/mom-just-learned-to-text-one-liner/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8/leaderboard)
+[![reward](https://make.fun/badge/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8/htyo00/mom-just-learned-to-text-one-liner/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8)
 
 Entry for the make.fun bounty
 [Mom Just Learned to Text: The One-Liner](https://make.fun/bounty/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8):
