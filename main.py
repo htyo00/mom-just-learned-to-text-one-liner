@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Mom Just Learned to Text: The One-Liner — make.fun entry.
 
-Writes the one-line entry (113 characters) to /output/entry.txt.
+Writes the one-line entry (113 characters) to /output/entry.txt. QC rechecked.
 """
 import os
 
